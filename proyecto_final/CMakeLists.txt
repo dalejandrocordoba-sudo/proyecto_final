@@ -48,6 +48,10 @@ add_executable(proyecto_final
     pepsiman.cpp
     proyectil.cpp
     recursos.cpp
+    objetomundo.h
+    objetomundo.cpp
+    pepsiman.h
+    pepsiman.cpp
 )
 
 # Incrustar imágenes y audios en la raíz "/" (para rutas como ":/pepsiman_pedalear_A_01.png" o "qrc:/opening.wav")
